@@ -6,7 +6,7 @@ let todo;
 let localData = JSON.parse(localStorage.getItem("todo"));
 let todoList = localData || [];
 
-/** Creating function to get unique id */
+// Creating function to get unique id
 function uuid() {
   return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(
     /[xy]/g,
